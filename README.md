@@ -19,4 +19,6 @@ Built to simplify repetitive Accounts Receivable (A/R) and spreadsheet tracking 
 
 ## Screenshots
 
-*(Add 1–2 screenshots of your running dashboard here after you launch it.)*
+
+<img width="1365" height="633" alt="Screenshot 2026-12-17 211208" src="https://github.com/user-attachments/assets/04a17afc-00cf-469e-a1d6-c9da9d1e6c80" />
+<img width="1365" height="629" alt="Screenshot 2026-12-17 211226" src="https://github.com/user-attachments/assets/cd2ac1d6-3727-415f-a362-14e989e598a8" />
