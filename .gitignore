@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.venv/
+venv/
+env/
+
+# Streamlit secrets & local config
+.streamlit/secrets.toml
+.env
+
+# Ignore local spreadsheets to avoid pushing real financial data
+*.xlsx
+*.xls
+!data/sample_invoices.xlsx
+
+# OS & Editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
