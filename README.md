@@ -17,6 +17,10 @@ Built to simplify repetitive Accounts Receivable (A/R) and spreadsheet tracking 
 
 ---
 
+## Sample excel
+[sample_invoices.xlsx](https://github.com/user-attachments/files/36547464/sample_invoices.xlsx)
+
+
 ## Screenshots
 
 
